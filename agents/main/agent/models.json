@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "local_proxy": {
+      "baseUrl": "http://127.0.0.1:4000/v1",
+      "api": "openai-responses",
+      "models": [
+        {
+          "id": "gemini/gemini-3.1-pro",
+          "name": "Gemini 3.1 Pro",
+          "contextWindow": 1000000,
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "maxTokens": 8192,
+          "api": "openai-responses"
+        }
+      ],
+      "apiKey": "sk-viron-proxy-root-2026"
+    }
+  }
+}

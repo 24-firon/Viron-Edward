@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.2.26",
+    "lastTouchedAt": "2026-02-28T07:19:04.534Z"
+  },
+  "agents": {
+    "defaults": {
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "model": {
+        "primary": "local_proxy/gemini/gemini-3.1-pro"
+      }
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "pairing",
+      "botToken": "8794910582:AAHiuCHJ1oGqqRq5HFAfq0nKgrppEQ9mziA",
+      "groupPolicy": "allowlist",
+      "streaming": "off"
+    }
+  },
+  "gateway": {
+    "port": 3000,
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "57c35e07d8a2ea107d415068bca2174bdde2bc4140fe054c"
+    }
+  },
+  "models": {
+    "providers": {
+      "local_proxy": {
+        "baseUrl": "http://127.0.0.1:4000/v1",
+        "api": "openai-responses",
+        "models": [
+          {
+            "id": "gemini/gemini-3.1-pro",
+            "name": "Gemini 3.1 Pro",
+            "contextWindow": 1000000
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      }
+    }
+  }
+}

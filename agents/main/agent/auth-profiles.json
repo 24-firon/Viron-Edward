@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "profiles": {
+    "local_proxy:default": {
+      "provider": "local_proxy",
+      "type": "api_key",
+      "key": "sk-viron-proxy-root-2026"
+    }
+  }
+}
